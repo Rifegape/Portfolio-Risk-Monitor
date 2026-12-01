@@ -1,6 +1,6 @@
-# Endowment Risk Monitor
+# Portfolio Risk Monitor
 
-Dashboard en Python/Dash para medir el **riesgo, la exposición a alternativos, el impacto de escenarios de estrés y la liquidez** de un portafolio multiactivo tipo endowment, con moneda base CLP.
+Dashboard en Python/Dash para medir el **riesgo, la exposición a alternativos, el impacto de escenarios de estrés y la liquidez** de un portafolio multiactivo con activos alternativos, como el de un endowment o un family office, con moneda base CLP.
 
 El proyecto aborda tres problemas que los comités de inversión suelen subestimar cuando el portafolio tiene activos privados:
 

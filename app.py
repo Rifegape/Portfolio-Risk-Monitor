@@ -1,4 +1,4 @@
-"""Endowment Risk Monitor — dashboard en Dash.
+"""Portfolio Risk Monitor — dashboard en Dash.
 
 Ejecutar localmente:  python app.py   (http://127.0.0.1:8050)
 Producción (Render):  gunicorn app:server
@@ -301,14 +301,14 @@ def tab_liquidez() -> html.Div:
 
 
 # ---------------------------------------------------------------- app
-app = Dash(__name__, title="Endowment Risk Monitor", suppress_callback_exceptions=True)
+app = Dash(__name__, title="Portfolio Risk Monitor", suppress_callback_exceptions=True)
 server = app.server
 
 app.layout = html.Div([
     html.Header([
         html.Div([
-            html.H1("Endowment Risk Monitor"),
-            html.P("Riesgo, alternativos, estrés y liquidez de un portafolio multiactivo tipo endowment"),
+            html.H1("Portfolio Risk Monitor"),
+            html.P("Riesgo, estrés y liquidez de un portafolio multiactivo con activos alternativos"),
         ]),
         html.Span("Datos sintéticos de ejemplo · CLP", className="badge"),
     ], className="top"),
@@ -322,7 +322,7 @@ app.layout = html.Div([
     ]),
     html.Div(id="tab-content"),
     html.Footer([
-        "Proyecto demostrativo de Ricardo García Pereira, CFA. Los datos son sintéticos y los escenarios ilustrativos; "
+        "Los datos son sintéticos y los escenarios ilustrativos; "
         "no constituyen recomendación de inversión. Reemplaza data/*.csv y erm/config.py para usarlo con un portafolio real.",
     ]),
 ], className="wrap")
